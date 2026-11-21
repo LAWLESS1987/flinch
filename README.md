@@ -30,8 +30,8 @@ Start with each folder's own `README.md`. It says what that record is and what i
 - **Not the place of record.** Each source repository keeps its own history, its own retraction ledger and its own
   checks. Where a source and this copy differ, the source is right and this copy is out of date.
 - **Not a new record.** No finding, claim or measurement was added here.
-- **Not the commit history.** This repository's history starts with the copy. The histories of the two records are
-  in the source repositories.
+- **Not a rewritten history.** The commits below the merge are the sources' own, with the authors and dates they
+  have there. See History below.
 - **Not the observability work.** This repository's description on GitHub names an observability protocol, a
   detector and controls. Those are not in this copy. They live in
   [flinch-observability](https://github.com/LAWLESS1987/flinch-observability).
@@ -44,6 +44,19 @@ copy that could be searched, so this copy was built from the two sources' main b
 The states of 2026-11-14 were not used: at that date both READMEs still carried a sentence about another
 repository, spiking-experiments, which that repository's own ledger had withdrawn on 2026-11-09 (its entry SE-R2).
 The sentence was taken out of both READMEs on 2026-11-20.
+
+## History
+
+The copy came first, as one commit with no parents (`868f0b9`). Later the same day, on the owner's word, the two
+records' histories were joined on top of it by a merge commit that changed no file in either folder. That merge
+has three parents: the copy, flinch-record at `f3d7364` and grokflinch at `0249391`. They bring 24 commits, 13 and
+11.
+
+In those commits the files sit at the top of their own repositories, so `git log -- flinch-record/README.md`
+stops at the copy. To walk a record's own history use `git log f3d7364` or `git log 0249391`.
+
+[2026-11-21: the first form of this README said this repository did not carry the two histories. That was true of
+the copy. It stopped being true with the merge, and the sentence was replaced by this section.]
 
 ## Checks
 
