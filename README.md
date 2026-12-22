@@ -18,7 +18,9 @@ Two public records of one pattern, side by side.
 
 ## What this is
 
-A copy of the two repositories as they stood at the commits above, each in its own folder, byte for byte. Nothing
+A copy of the two repositories, first taken at the commits above, each in its own folder. On 2026-12-05
+`MANIFEST.sha256` and `research_grade.py` were updated in both folders; they now match flinch-record c56ec68 and
+grokflinch e975ab9. Nothing
 inside either folder was edited to make this copy. They sit in folders because 11 of their paths have the same
 name (`README.md`, `LICENSE`, `research_grade.py`, `MANIFEST.sha256`, `docs/RETRACTED.json` and others), so they
 cannot share one root without one overwriting the other.
@@ -63,8 +65,8 @@ the copy. It stopped being true with the merge, and the sentence was replaced by
 Each folder carries its own auditability check and passes it from inside its folder:
 
 ```
-cd flinch-record && python -I research_grade.py     # 39 of 39 on the day of the copy
-cd grokflinch    && python -I research_grade.py     # 53 of 53 on the day of the copy
+cd flinch-record && python -I research_grade.py     # 43 of 43 on 2026-12-22; 39 of 39 on the day of the copy
+cd grokflinch    && python -I research_grade.py     # 57 of 57 on 2026-12-22; 53 of 53 on the day of the copy
 ```
 
 The workflow in `.github/workflows/tests.yml` runs both. The workflow files inside the two folders are part of the
